@@ -1283,7 +1283,7 @@ class BaseSingleDataset(Dataset):
             if not os.path.exists(load_path):
                 load_path = self.precomputed_emb_dir / f"{traj_name.split('_Pro_lig')[0]}.pt"
             if not os.path.exists(load_path):
-                load_path = self.precomputed_emb_dir / f"{traj_name.split("|")[0]}.pt"
+                load_path = self.precomputed_emb_dir / f"{traj_name.split('|')[0]}.pt"
             
             # print("loading msa from", load_path)
             if os.path.exists(load_path):
